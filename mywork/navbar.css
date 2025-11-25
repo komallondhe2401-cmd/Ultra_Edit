@@ -1,0 +1,115 @@
+.main{
+    display: flex;
+    border: 1px solid black;
+    height: 10vh;
+    justify-content: flex-end;
+    column-gap:50px;
+    font-size: 20px;
+    align-items: center;
+    padding-right: 50px;
+}
+.logo{
+    position: absolute;
+    left: 10px;
+}
+.product{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    cursor: pointer;
+}
+.price{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    cursor: pointer;
+}
+.Resources{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    cursor: pointer;
+}
+.Company{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    cursor: pointer;
+}
+.Download{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    cursor: pointer;
+}
+
+
+/* exercise 7 */
+
+.Heading{
+    text-align: center;
+    font-size: 50px;
+}
+
+.subhead2{
+    font-size: 20px;
+}
+
+.subhead3{
+    position: relative;
+   left: 200px;
+   display: flex;             
+  align-items: center;       
+  gap: 15px; 
+}
+
+.subhead3 p:first-of-type{
+    font-size: 30px;
+}
+
+.Language{
+    position: relative;
+    left: 200px;
+}
+
+.Language{
+    display: grid;
+     grid-template-columns: repeat(3, 0.5fr);
+    height: 50vh;
+    width: 70vw;
+    border: 3px solid black;
+    justify-items: center;
+    align-items: center;
+    place-items: center;
+    text-align: center;
+    font-size: 30px;
+    
+}
+@media (max-width: 768px) {       /*if screen get less than 768*/
+  .Language {
+    grid-template-columns: 1fr; /* 1 grid per row */
+  }
+}
+.inner_data{
+    font-size: 20px;
+}
+
+.main_button{
+    font-size: 30px;
+    background-color: rgb(83, 155, 181);
+    color: aliceblue;
+    margin: 10px;
+    padding: 10px;
+}
+button{
+    font-size: 20px;
+    background-color: rgb(123, 168, 123);
+}
+
+.grid{
+     height: 15vh;
+     width: 20vw;
+     border: 3px solid rgb(155, 10, 59);
+     grid-template-columns: 1fr 1fr 1fr;
+    background-color: rgb(208, 207, 207);
+}
